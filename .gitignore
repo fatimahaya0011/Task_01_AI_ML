@@ -1,0 +1,4 @@
+# raw file is 122 MB (over GitHub's 100 MB limit); download it from Kaggle
+dataset/cars_details_merges.csv
+.ipynb_checkpoints/
+__pycache__/
